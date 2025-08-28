@@ -14,3 +14,4 @@ shortbtn.addEventListener("click",function(){
 reloadbtn.addEventListener("click",function(){
     location.reload();
 })
+// aryan gupta bca 1 sec-EA
